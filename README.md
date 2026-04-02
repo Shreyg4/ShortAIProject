@@ -1,6 +1,7 @@
-Name: Shreyas Sundar Ganesh
-Netid: 2320221
-Deployed Site: https://sweet-sunburst-c62a01.netlify.app/
+Name: Shreyas Sundar Ganesh  
+Netid: 2320221  
+Deployed Site: https://sweet-sunburst-c62a01.netlify.app/  
+Github Repo: https://github.com/Shreyg4/ShortAIProject  
 # Minesweeper Recreation
 This project is a recreation of the classic game Minesweeper. The objective of the game is to clear a rectangular grid containing hidden "mines" without detonating any of them. The player receives clues about the number of neighboring mines in the form of numbers displayed on the grid.
 
